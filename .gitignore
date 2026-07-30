@@ -1,0 +1,14 @@
+# Node.js dependencies and tool output
+node_modules/
+coverage/
+.nyc_output/
+npm-debug.log*
+
+# Local importer database and SQLite transient files
+data/game.db
+data/game.db-*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/

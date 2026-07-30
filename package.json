@@ -1,0 +1,14 @@
+{
+  "name": "reality-guesser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ReAIity Guesser: a static image game where players identify the real image in newsletter-sourced pairs.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
