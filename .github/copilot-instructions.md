@@ -1,5 +1,5 @@
 <!-- SPECKIT START -->
 For additional context about technologies to be used, project structure,
 shell commands, and other important information, read the current plan
-at specs/001-local-real-image-game/plan.md
+at specs/002-collect-newsletter-rounds/plan.md
 <!-- SPECKIT END -->
