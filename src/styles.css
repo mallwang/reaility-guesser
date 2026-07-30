@@ -1,0 +1,194 @@
+:root {
+  color: #18221c;
+  background: #e8efe5;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+}
+
+.game-shell {
+  width: min(100% - 2rem, 68rem);
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #8d3d20;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0.35rem 0 1.5rem;
+}
+
+.status-view,
+#game-view {
+  padding: 1.5rem 0;
+}
+
+.game-header {
+  border-bottom: 1px solid #b8c6b7;
+}
+
+.game-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #425246;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.choice {
+  position: relative;
+  display: grid;
+  gap: 0.75rem;
+  overflow: hidden;
+  padding: 0;
+  color: inherit;
+  background: #fffdf7;
+  border: 2px solid #b8c6b7;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.choice:not(:disabled):hover,
+.choice:not(:disabled):focus-visible {
+  border-color: #8d3d20;
+  box-shadow: 5px 5px 0 #e8b15a;
+  outline: none;
+  transform: translate(-2px, -2px);
+}
+
+.choice:disabled {
+  cursor: default;
+}
+
+.choice img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.choice-label {
+  padding: 0 1rem 1rem;
+  font-family: "Trebuchet MS", sans-serif;
+  font-weight: 700;
+}
+
+.choice.is-selected {
+  border-color: #275d77;
+}
+
+.choice.is-correct {
+  border-color: #2e6d42;
+  box-shadow: inset 0 -5px #84bd71;
+}
+
+.choice.is-incorrect {
+  border-color: #a33434;
+  box-shadow: inset 0 -5px #dc7474;
+}
+
+.result {
+  min-height: 1.5rem;
+  font-weight: 700;
+}
+
+.action-button,
+#advance-button {
+  padding: 0.7rem 1rem;
+  color: #fffdf7;
+  background: #8d3d20;
+  border: 2px solid #8d3d20;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Trebuchet MS", sans-serif;
+  font-weight: 700;
+}
+
+.action-button:hover,
+.action-button:focus-visible,
+#advance-button:hover,
+#advance-button:focus-visible {
+  color: #18221c;
+  background: #e8b15a;
+  border-color: #18221c;
+  outline: none;
+}
+
+#complete-view {
+  display: grid;
+  min-height: calc(100vh - 11rem);
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+}
+
+#complete-view h2 {
+  margin-bottom: 1rem;
+}
+
+.completion-kicker {
+  margin: 0;
+  color: #8d3d20;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.final-score {
+  margin: 0.25rem 0;
+  color: #2e6d42;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+#completion-summary {
+  margin: 0.5rem 0 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .game-shell {
+    padding: 1.5rem 0;
+  }
+
+  .choices {
+    grid-template-columns: 1fr;
+  }
+}

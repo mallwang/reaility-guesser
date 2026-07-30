@@ -12,9 +12,9 @@
 
 **Purpose**: Establish the static application layout and local development commands.
 
-- [ ] T001 Create the static application directories and initial module files in `src/`, `data/`, and `assets/examples/`
-- [ ] T002 Configure the Node.js test and static-server scripts in `package.json`
-- [ ] T003 [P] Create the semantic static application shell with loading, game, unavailable, and completion regions in `src/index.html`
+- [x] T001 Create the static application directories and initial module files in `src/`, `data/`, and `assets/examples/`
+- [x] T002 Configure the Node.js test and static-server scripts in `package.json`
+- [x] T003 [P] Create the semantic static application shell with loading, game, unavailable, and completion regions in `src/index.html`
 
 ---
 
@@ -24,9 +24,9 @@
 
 **⚠️ CRITICAL**: Complete this phase before implementing user stories.
 
-- [ ] T004 [P] Add valid, invalid, duplicate-ID, ambiguous-answer, and non-local-path cases for manifest validation in `src/manifest.test.js`
-- [ ] T005 Implement pure round-record validation and relative manifest loading with clear failure results in `src/manifest.js`
-- [ ] T006 Connect the application boot sequence to the local round manifest loading state in `src/app.js`
+- [x] T004 [P] Add valid, invalid, duplicate-ID, ambiguous-answer, and non-local-path cases for manifest validation in `src/manifest.test.js`
+- [x] T005 Implement pure round-record validation and relative manifest loading with clear failure results in `src/manifest.js`
+- [x] T006 Connect the application boot sequence to the local round manifest loading state in `src/app.js`
 
 **Checkpoint**: Manifest content is isolated from game behavior, malformed data cannot become playable, and the application can represent a loading or unavailable outcome.
 
@@ -40,13 +40,13 @@
 
 ### Tests for User Story 1
 
-- [ ] T007 [P] [US1] Add selection, correct-answer, incorrect-answer, and repeated-selection state-transition tests in `src/game.test.js`
+- [x] T007 [P] [US1] Add selection, correct-answer, incorrect-answer, and repeated-selection state-transition tests in `src/game.test.js`
 
 ### Implementation for User Story 1
 
-- [ ] T008 [US1] Implement session initialization and immutable choose/reveal state transitions in `src/game.js`
-- [ ] T009 [US1] Render the current pair, accessible choice controls, selection states, and explicit answer reveal in `src/app.js`
-- [ ] T010 [US1] Style responsive choice, selected, correct, incorrect, result, and unavailable states in `src/styles.css`
+- [x] T008 [US1] Implement session initialization and immutable choose/reveal state transitions in `src/game.js`
+- [x] T009 [US1] Render the current pair, accessible choice controls, selection states, and explicit answer reveal in `src/app.js`
+- [x] T010 [US1] Style responsive choice, selected, correct, incorrect, result, and unavailable states in `src/styles.css`
 
 **Checkpoint**: A single valid round can be played, reveals a clear outcome, and cannot have its recorded answer or score changed after reveal.
 
@@ -60,13 +60,13 @@
 
 ### Tests for User Story 2
 
-- [ ] T011 [P] [US2] Add advance, score-retention, final-round, and complete-state transition tests in `src/game.test.js`
+- [x] T011 [P] [US2] Add advance, score-retention, final-round, and complete-state transition tests in `src/game.test.js`
 
 ### Implementation for User Story 2
 
-- [ ] T012 [US2] Implement advance and completion state transitions while retaining the session score in `src/game.js`
-- [ ] T013 [US2] Render round progress, score, advance control, and final score without a nonexistent next-round control in `src/app.js`
-- [ ] T014 [US2] Add responsive layout and visual treatment for progress, advance, and final-score states in `src/styles.css`
+- [x] T012 [US2] Implement advance and completion state transitions while retaining the session score in `src/game.js`
+- [x] T013 [US2] Render round progress, score, advance control, and final score without a nonexistent next-round control in `src/app.js`
+- [x] T014 [US2] Add responsive layout and visual treatment for progress, advance, and final-score states in `src/styles.css`
 
 **Checkpoint**: The player can finish a multi-round session in manifest order without reloading, receiving exactly one point per correct selection and a final total.
 
@@ -80,14 +80,14 @@
 
 ### Tests for User Story 3
 
-- [ ] T015 [P] [US3] Add tests that load the bundled manifest and assert at least two valid two-choice rounds in `src/manifest.test.js`
+- [x] T015 [P] [US3] Add tests that load the bundled manifest and assert at least two valid two-choice rounds in `src/manifest.test.js`
 
 ### Implementation for User Story 3
 
-- [ ] T016 [P] [US3] Add two permitted locally bundled image pairs in `assets/examples/`
-- [ ] T017 [US3] Define two valid editable example rounds with relative local image paths in `data/rounds.json`
-- [ ] T018 [US3] Handle failed current-round image loads by replacing the game with a clear unavailable-content message in `src/app.js`
-- [ ] T019 [US3] Document the local server command, browser validation, and unchanged static-host parity check in `README.md`
+- [x] T016 [P] [US3] Add two permitted locally bundled image pairs in `assets/examples/`
+- [x] T017 [US3] Define two valid editable example rounds with relative local image paths in `data/rounds.json`
+- [x] T018 [US3] Handle failed current-round image loads by replacing the game with a clear unavailable-content message in `src/app.js`
+- [x] T019 [US3] Document the local server command, browser validation, and unchanged static-host parity check in `README.md`
 
 **Checkpoint**: A fresh checkout includes two playable bundled rounds; failed image rendering and unavailable content show a clear non-playable outcome.
 
@@ -97,10 +97,10 @@
 
 **Purpose**: Verify the complete feature against its local-only, responsive, and hosting-parity constraints.
 
-- [ ] T020 Run the complete Node.js unit-test suite and repair any failures in `src/game.test.js` and `src/manifest.test.js`
-- [ ] T021 Perform every local browser scenario, including repeated selection and malformed-manifest handling, from `specs/001-local-real-image-game/quickstart.md`
+- [x] T020 Run the complete Node.js unit-test suite and repair any failures in `src/game.test.js` and `src/manifest.test.js`
+- [x] T021 Perform every local browser scenario, including repeated selection and malformed-manifest handling, from `specs/001-local-real-image-game/quickstart.md`
 - [ ] T022 Deploy unchanged static files and repeat the hosted browser validation in `specs/001-local-real-image-game/quickstart.md`
-- [ ] T023 Review local paths, browser-only state, and exclusion of remote services or persistence against `specs/001-local-real-image-game/spec.md`
+- [x] T023 Review local paths, browser-only state, and exclusion of remote services or persistence against `specs/001-local-real-image-game/spec.md`
 
 ---
 

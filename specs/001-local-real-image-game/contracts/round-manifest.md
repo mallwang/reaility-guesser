@@ -17,13 +17,13 @@ gameplay, scoring, or DOM behavior.
       {
         "id": "a",
         "label": "Image A",
-        "imageSrc": "../assets/examples/forest-a.jpg",
+        "imageSrc": "./assets/examples/forest-a.jpg",
         "alt": "Sunlight through a forest canopy"
       },
       {
         "id": "b",
         "label": "Image B",
-        "imageSrc": "../assets/examples/forest-b.jpg",
+        "imageSrc": "./assets/examples/forest-b.jpg",
         "alt": "A forest path surrounded by trees"
       }
     ],
