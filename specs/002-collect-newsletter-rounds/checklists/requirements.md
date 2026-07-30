@@ -31,5 +31,6 @@
 
 ## Notes
 
-- Validated on 2026-07-30. The date-based bundled asset naming convention is an explicit content contract from the feature request, rather than an implementation choice.
-- The local collection workflow is intentionally distinct from the static runtime game, preserving local-only player behavior.
+- Revalidated on 2026-07-30 after inspecting the public archive and representative server-rendered issues.
+- The specification limits collection to the same-issue `Real.png`/`Fake.png` pair; poll links, reader comments, and external image links are out of scope.
+- The local collection workflow remains distinct from the static runtime game, preserving local-only player behavior.

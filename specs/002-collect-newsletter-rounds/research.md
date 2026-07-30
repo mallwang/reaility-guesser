@@ -8,52 +8,38 @@ extraction.
 
 **Rationale**: Native APIs provide requests, redirects, binary image downloads,
 and atomic filesystem operations without exposing remote behavior to the player.
-Cheerio provides reliable section-bounded traversal of static newsletter HTML,
-including common lazy-image attributes, without requiring a browser runtime.
+Cheerio provides reliable bounded traversal of server-rendered newsletter HTML
+without requiring a browser runtime.
 
 **Alternatives considered**:
 
-- HTML regular expressions: rejected because headings, lazy-loaded media, and
-  nested markup make the extractor too fragile.
-- Browser automation: deferred because it adds a substantial runtime and install
-  cost. It may become a fallback only if the verified archive requires client-side
-  rendering.
+- HTML regular expressions: rejected because nested markup and unrelated images
+  make the extractor too fragile.
+- Browser automation: rejected because observed archive and issue content is
+  server-rendered and browser automation would add unnecessary runtime cost.
 
-## Issue and Pair Extraction
+## Archive and Pair Extraction
 
-**Decision**: Accept explicit issue URLs and optional archive discovery. Normalize
-the `Games` heading, extract only within that heading's section, and create a
-candidate only when exactly two intended game images can be identified.
+**Decision**: Discover selected issues through the archive's dated newsletter
+links. Within a selected server-rendered issue, bound extraction to the `GAMES`
+section and accept exactly one source image labelled `Real.png` and exactly one
+source image labelled `Fake.png`.
 
-**Rationale**: Explicit URLs make collection repeatable while archive ordering can
-locate the next available resolution issue. Restricting extraction to a bounded
-section and rejecting zero, one, or more than two candidate images prevents
-decorative media from becoming a game pair.
-
-**Alternatives considered**:
-
-- Inferring URL routes or publication dates from URL text: rejected because site
-  routes and date formats can change.
-- Choosing the first two images from a section: rejected because it silently
-  accepts ambiguous editorial content.
-
-## Answer and Reaction Curation
-
-**Decision**: Retain `realChoiceId` as the answer authority. Record the resolving
-issue as provenance only after an unambiguous result maps to `a` or `b`. Treat
-reader reactions as optional, curator-reviewed manifest entries with a maximum of
-five per round.
-
-**Rationale**: A second answer field would duplicate existing game semantics and
-create mismatch risk. Conservative resolution avoids inferred answers. Manual
-reaction approval is necessary to exclude private, sensitive, or unsuitable text.
+**Rationale**: The live archive exposes a displayed publication date and direct
+link for each issue. Live issue HTML contains the game prompt, login-gated poll
+links, and Beehiiv CDN images whose labels identify the real and fake image. The
+labels resolve the answer in the same issue without inference or a later newsletter.
 
 **Alternatives considered**:
 
-- Include unresolved pairs in the playable manifest: rejected because it risks
-  rendering a round without a verified answer.
-- Automatically publish extracted comments: rejected because source availability
-  is not sufficient editorial approval.
+- Infer the answer from poll links: rejected because both links are login-gated
+  and irrelevant to image classification.
+- Inspect a next issue for an answer: rejected because `Real.png` and `Fake.png`
+  provide direct same-issue answer evidence.
+- Follow original-image or AI-image links: rejected because they are unnecessary
+  to download displayed game images or determine the answer.
+- Choose the first two images in a section: rejected because it silently accepts
+  decorative or editorial content.
 
 ## Durable Writes and Repeat Runs
 
@@ -69,19 +55,13 @@ replacement targeting and status codes make re-runs idempotent and reviewable.
 **Alternatives considered**:
 
 - Broad `--force`: rejected because it makes accidental replacement too easy.
-- A collector database: rejected for the initial scope; local assets and manifest
-  are the publishable source of truth, while reports provide operational history.
+- A collector database: rejected because local assets and manifest are the
+  publishable source of truth, while reports provide operational history.
 
 ## Static Delivery
 
 **Decision**: Keep all collected files under existing `assets/` and `data/`
-directories, which the build already copies to `dist/`. Browser code must use
-only local relative asset paths and manifest data.
+directories, which the build already copies to `dist/`. Browser code uses only
+local relative asset paths and manifest data.
 
-**Rationale**: This preserves unchanged static-host deployment and offline play
-after a build, including provenance and reactions.
-
-**Alternatives considered**:
-
-- Loading newsletter pages on reveal: rejected because it violates static-only
-  play, hosting parity, and offline requirements.
+**Rationale**: This preserves unchanged static-host deployment and offline play.
