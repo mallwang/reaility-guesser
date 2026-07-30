@@ -1,0 +1,40 @@
+[
+  {
+    "id": "coastal-light",
+    "prompt": "Which coastal scene is the unaltered photograph?",
+    "choices": [
+      {
+        "id": "cliff",
+        "label": "Cliffside view",
+        "imageSrc": "./assets/examples/coast-cliff.jpg",
+        "alt": "A blue coastal bay viewed from a green cliff"
+      },
+      {
+        "id": "shore",
+        "label": "Quiet shore",
+        "imageSrc": "./assets/examples/coast-shore.jpg",
+        "alt": "Waves meeting a wide sandy shore"
+      }
+    ],
+    "realChoiceId": "cliff"
+  },
+  {
+    "id": "forest-hour",
+    "prompt": "Which forest scene is the unaltered photograph?",
+    "choices": [
+      {
+        "id": "canopy",
+        "label": "Sunlit canopy",
+        "imageSrc": "./assets/examples/forest-canopy.jpg",
+        "alt": "Sunlight filtering through a dense green forest canopy"
+      },
+      {
+        "id": "trail",
+        "label": "Misty trail",
+        "imageSrc": "./assets/examples/forest-trail.jpg",
+        "alt": "A narrow trail passing through a misty forest"
+      }
+    ],
+    "realChoiceId": "trail"
+  }
+]

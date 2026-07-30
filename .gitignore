@@ -3,6 +3,10 @@ node_modules/
 coverage/
 .nyc_output/
 npm-debug.log*
+dist/
+build/
+*.log
+.env*
 
 # Local importer database and SQLite transient files
 data/game.db
@@ -12,3 +16,4 @@ data/game.db-*
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/

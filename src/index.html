@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A local image guessing game." />
+    <title>ReAIity Guesser</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-labelledby="game-title">
+      <header class="game-header">
+        <p class="eyebrow">Image intuition test</p>
+        <h1 id="game-title">ReAIity Guesser</h1>
+      </header>
+
+      <section id="loading-view" class="status-view" aria-live="polite">
+        <p>Preparing local game content...</p>
+      </section>
+
+      <section id="game-view" hidden aria-live="polite">
+        <div class="game-meta">
+          <p id="round-progress"></p>
+          <p id="score"></p>
+        </div>
+        <h2 id="round-prompt"></h2>
+        <div id="choices" class="choices" aria-label="Image choices"></div>
+        <p id="result" class="result" aria-live="assertive"></p>
+        <button id="advance-button" type="button" hidden></button>
+      </section>
+
+      <section
+        id="unavailable-view"
+        class="status-view"
+        hidden
+        aria-live="assertive"
+      >
+        <h2>Content unavailable</h2>
+        <p id="unavailable-message"></p>
+      </section>
+
+      <section
+        id="complete-view"
+        class="status-view"
+        hidden
+        aria-live="assertive"
+      >
+        <h2>Game complete</h2>
+        <p class="completion-kicker">Final score</p>
+        <p id="final-score" class="final-score"></p>
+        <p id="completion-summary"></p>
+        <button id="retry-button" class="action-button" type="button">
+          Play again
+        </button>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/party-js@latest/bundle/party.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
