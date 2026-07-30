@@ -1,8 +1,9 @@
 <!--
 Sync Impact Report
-- Version change: unversioned template -> 1.0.0
+- Version change: 1.0.0 -> 1.1.0
 - Modified principles: template placeholders -> Static-Only Play; Simple Game Loop;
 	Hosting Parity; Content-Behavior Separation; Local-Only Player Data
+- Added principle: Content Rights and Responsible Publication
 - Added sections: Product Constraints; Delivery Workflow; Governance
 - Removed sections: placeholder-only template guidance
 - Templates: .specify/templates/plan-template.md, .specify/templates/spec-template.md,
@@ -45,18 +46,34 @@ be replaced or extended without rewriting the user interface or scoring logic.
 Version-one player selections and scores MUST remain in the browser and MUST NOT be
 transmitted, persisted remotely, or shared with other players.
 
+### VI. Content Rights and Responsible Publication
+
+Public access to a source does not grant permission to copy, scrape, store,
+publish, deploy, or redistribute its content. Curators MUST review and comply with
+the terms and licenses for every source and rights holder before extracting or using
+images. Content may be included in a committed repository, deployment, or other
+public distribution only with documented permission or an applicable license that
+covers the intended use.
+
+The Deep View's [Terms of Service](https://www.thedeepview.com/terms-of-service),
+reviewed on 2026-07-30, restrict software that copies and stores proprietary
+materials and prohibit publication or exploitation without permission. Therefore,
+The Deep View newsletter content and any third-party images shown through it MUST
+remain excluded unless the necessary rights are documented. This principle reduces
+legal risk but does not replace qualified legal advice.
+
 ## Product Constraints
 
 Each playable round MUST contain exactly two displayable images and one unambiguous
 correct answer. The interface MUST distinguish unselected, selected, correct, and
 incorrect states, and it MUST show the final score after the final available round.
-Bundled example assets and a round manifest MUST make the game playable from a fresh
-checkout.
+A fresh checkout without authorized local content MUST show the unavailable-content
+state instead of bundling unverified image assets.
 
-Version one includes bundled example assets, a static round manifest, image-pair
-gameplay, hover feedback, answer reveal, scoring, a final score, and static hosting
-support. It excludes sign-in, leaderboards, remote persistence, multiplayer,
-difficulty modes, and image-pair collection or import tooling.
+Version one includes authorized local round data, image-pair gameplay, hover
+feedback, answer reveal, scoring, a final score, and static hosting support. It
+excludes sign-in, leaderboards, remote persistence, multiplayer, and difficulty
+modes.
 
 ## Delivery Workflow
 
@@ -78,4 +95,4 @@ redefinitions, MINOR for new or materially expanded principles, and PATCH for
 clarifications that do not change governance. The current version establishes the
 first concrete governed constitution from the initialized template.
 
-**Version**: 1.0.0 | **Ratified**: 2026-07-30 | **Last Amended**: 2026-07-30
+**Version**: 1.1.0 | **Ratified**: 2026-07-30 | **Last Amended**: 2026-07-30

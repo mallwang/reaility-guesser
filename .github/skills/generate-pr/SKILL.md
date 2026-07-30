@@ -108,8 +108,8 @@ feat(game): reveal the selected image after each guess
 - `index.html`: provides semantic controls and regions for the game interface
 
 **Content**
-- `data/rounds.json`: defines locally bundled rounds, image paths, and correct-answer IDs
-- `assets/examples/`: adds the image pairs used by the initial rounds
+- `data/rounds.json`: optionally defines curator-local rounds, image paths, and correct-answer IDs
+- `assets/rounds/`: holds gitignored curator-local image pairs
 
 **Styles**
 - `styles.css`: adds responsive gameplay, result, and completion layouts

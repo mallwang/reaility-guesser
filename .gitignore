@@ -2,11 +2,17 @@
 node_modules/
 coverage/
 .nyc_output/
+playwright-report/
+test-results/
 npm-debug.log*
 dist/
 build/
 *.log
 .env*
+
+# Curator-generated round content is kept local until its usage rights are cleared.
+assets/
+data/rounds.json
 
 # Local importer database and SQLite transient files
 data/game.db
