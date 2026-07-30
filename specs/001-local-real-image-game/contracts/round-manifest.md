@@ -3,7 +3,7 @@
 ## Purpose
 
 This contract defines the static content boundary between curators and the game.
-Curators may add or replace bundled assets and manifest records without changing
+Curators may add or replace authorized local assets and manifest records without changing
 gameplay, scoring, or DOM behavior.
 
 ## Manifest example
@@ -11,19 +11,19 @@ gameplay, scoring, or DOM behavior.
 ```json
 [
   {
-    "id": "example-forest",
+    "id": "example-round",
     "prompt": "Which forest photograph is real?",
     "choices": [
       {
         "id": "a",
         "label": "Image A",
-        "imageSrc": "./assets/examples/forest-a.jpg",
+        "imageSrc": "./assets/rounds/example-a.jpg",
         "alt": "Sunlight through a forest canopy"
       },
       {
         "id": "b",
         "label": "Image B",
-        "imageSrc": "./assets/examples/forest-b.jpg",
+        "imageSrc": "./assets/rounds/example-b.jpg",
         "alt": "A forest path surrounded by trees"
       }
     ],

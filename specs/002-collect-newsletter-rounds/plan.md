@@ -6,8 +6,8 @@
 
 Add a local, curator-operated Node.js command that reads dated issue links from
 The Deep View newsletter archive, extracts the same-issue `Real.png` and
-`Fake.png` Games images, downloads them into version-controlled assets, and
-atomically updates the playable round manifest. The command ignores login-gated
+`Fake.png` Games images, downloads them into curator-local assets, and
+atomically updates the local playable round manifest. The command ignores login-gated
 poll links, reader comments, and external image links. It reports created,
 skipped, duplicate, and failed issues. Player-facing rounds remain fully local.
 
@@ -20,7 +20,7 @@ and tests; current desktop and mobile browsers for play
 `fs/promises`, and `URL` for collection; Cheerio for bounded server-side newsletter
 HTML extraction; `serve` invoked through `npx` for local static hosting
 
-**Storage**: Version-controlled `data/rounds.json`, locally bundled
+**Storage**: Gitignored `data/rounds.json`, locally bundled gitignored
 `assets/rounds/` files, and optional local collection reports; in-memory browser
 session state only
 
@@ -45,7 +45,7 @@ preserve original image extensions when safely available and avoid silent
 replacement
 
 **Scale/Scope**: One local CLI, one source-specific extraction boundary, and a
-version-controlled manifest and assets collection. Polls, reader comments, and
+gitignored local manifest and assets collection. Polls, reader comments, and
 external source links are not collected.
 
 ## Constitution Check
@@ -64,10 +64,9 @@ No constitution violations or exceptions are required.
 
 ```text
 assets/
-├── examples/                    # Existing bundled sample pairs
-└── rounds/                      # Newsletter images: YYYYMMDD-real|fake.ext
+└── rounds/                      # Gitignored newsletter images: YYYYMMDD-real|fake.ext
 data/
-└── rounds.json                  # Playable local newsletter rounds
+└── rounds.json                  # Gitignored playable local newsletter rounds
 scripts/
 ├── build.js                     # Static artifact build
 ├── collect-newsletter-rounds.js # Curator CLI entry point

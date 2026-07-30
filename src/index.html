@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="A local image guessing game." />
     <title>ReAIity Guesser</title>
+    <link rel="icon" type="image/jpeg" href="./reaility-icon-v1.jpg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -25,6 +26,12 @@
         </div>
         <h2 id="round-prompt"></h2>
         <div id="choices" class="choices" aria-label="Image choices"></div>
+        <aside class="keyboard-shortcuts" aria-label="Keyboard shortcuts">
+          <p class="keyboard-shortcuts-title">Keyboard</p>
+          <p><kbd>1</kbd> First image</p>
+          <p><kbd>2</kbd> Second image</p>
+          <p><kbd>Space</kbd> or <kbd>Enter</kbd> Next round</p>
+        </aside>
         <p id="result" class="result" aria-live="assertive"></p>
         <button id="advance-button" type="button" hidden></button>
       </section>
@@ -49,9 +56,7 @@
         <p class="completion-kicker">Final score</p>
         <p id="final-score" class="final-score"></p>
         <p id="completion-summary"></p>
-        <button id="retry-button" class="action-button" type="button">
-          Play again
-        </button>
+        <p class="reload-game"><kbd>F5</kbd> Reload to play again</p>
       </section>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/party-js@latest/bundle/party.min.js"></script>

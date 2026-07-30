@@ -14,7 +14,6 @@ const advanceButton = document.querySelector("#advance-button");
 const unavailableMessage = document.querySelector("#unavailable-message");
 const finalScore = document.querySelector("#final-score");
 const completionSummary = document.querySelector("#completion-summary");
-const retryButton = document.querySelector("#retry-button");
 
 let session;
 let finalConfettiInterval;
@@ -71,14 +70,16 @@ function renderChoice(choice, round) {
   button.className = "choice";
   button.type = "button";
   button.dataset.choiceId = choice.id;
+  if (round.provenance?.issue) button.classList.add("is-newsletter-round");
   button.disabled = hasRevealed;
   button.setAttribute("aria-pressed", String(isSelected));
   button.setAttribute("aria-describedby", "result");
 
   if (isSelected) button.classList.add("is-selected");
   if (hasRevealed && isCorrect) button.classList.add("is-correct");
-  if (hasRevealed && isSelected && !isCorrect)
+  if (hasRevealed && !isCorrect) {
     button.classList.add("is-incorrect");
+  }
 
   const image = document.createElement("img");
   image.src = choice.imageSrc;
@@ -130,7 +131,7 @@ function renderGame() {
         ? "See final score"
         : "Next round";
   } else {
-    result.textContent = "Choose the image you believe is real.";
+    result.textContent = "";
     advanceButton.hidden = true;
   }
 }
@@ -161,9 +162,26 @@ advanceButton.addEventListener("click", () => {
   render();
 });
 
-retryButton.addEventListener("click", () => {
-  session = createSession(session.rounds);
-  render();
+document.addEventListener("keydown", (event) => {
+  if (session.phase === "choosing" && ["1", "2"].includes(event.key)) {
+    const choice =
+      session.rounds[session.roundIndex].choices[Number(event.key) - 1];
+    if (!choice) return;
+
+    event.preventDefault();
+    session = chooseChoice(session, choice.id);
+    render();
+    return;
+  }
+
+  if (
+    session.phase === "revealed" &&
+    (event.key === "Enter" || event.code === "Space")
+  ) {
+    event.preventDefault();
+    session = advanceRound(session);
+    render();
+  }
 });
 
 async function boot() {

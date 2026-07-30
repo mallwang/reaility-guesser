@@ -1,18 +1,27 @@
 {
-  "name": "reality-guesser",
+  "name": "reaility-guesser",
+  "description": "ReAIity Guesser: a static image game with curator-supplied local image pairs.",
   "version": "0.1.0",
   "private": true,
-  "description": "ReAIity Guesser: a static image game where players identify the real image in newsletter-sourced pairs.",
-  "type": "module",
-  "scripts": {
-    "build": "node scripts/build.js",
-    "start": "npm run build && npx --yes serve dist",
-    "test": "node --test"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mallwang/reaility-guesser"
   },
   "engines": {
     "node": ">=22"
   },
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "extract-newsletter-images": "node scripts/collect-newsletter-rounds.js",
+    "start": "npm run build && npx --yes serve dist",
+    "test": "node --test",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report"
+  },
   "dependencies": {
-    "cheerio": "^1.2.0"
+    "cheerio": "^1.2.0",
+    "playwright": "^1.62.0"
   }
 }

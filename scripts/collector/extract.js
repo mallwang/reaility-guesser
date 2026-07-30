@@ -32,19 +32,63 @@ function imageBeforeLabel($, label) {
   return null;
 }
 
+function imageLabelFromSource($, image, issueUrl) {
+  const source = sourceForImage($, image, issueUrl);
+  if (!source) return null;
+
+  const pathname = decodeURIComponent(new URL(source).pathname).toLowerCase();
+  if (pathname.endsWith(`/${sourceConfig.realLabel}`)) return "real";
+  if (pathname.endsWith(`/${sourceConfig.fakeLabel}`)) return "fake";
+  return null;
+}
+
+function pairFromSourceLabels($, gamesMarker, issueUrl) {
+  const elements = $("*").toArray();
+  const markerIndex = elements.indexOf(gamesMarker);
+  const imagesByLabel = { real: [], fake: [] };
+
+  for (const element of elements.slice(markerIndex + 1)) {
+    if (!$(element).is("img")) continue;
+    const label = imageLabelFromSource($, element, issueUrl);
+    if (label) imagesByLabel[label].push(element);
+  }
+
+  if (imagesByLabel.real.length !== 1 || imagesByLabel.fake.length !== 1) {
+    return null;
+  }
+
+  return Object.fromEntries(
+    Object.entries(imagesByLabel).map(([label, [image]]) => [
+      label,
+      {
+        url: sourceForImage($, image, issueUrl),
+        alt: $(image).attr("alt")?.trim() || `${label} image`,
+      },
+    ]),
+  );
+}
+
 export async function extractGamesPair(
   html,
   issueUrl = "https://www.thedeepview.com/",
 ) {
   const $ = load(await html);
-  const headings = $("h1, h2, h3, h4, h5, h6").filter((_, element) =>
-    isGamesHeading($(element).text()),
+  const gamesMarkers = $("*").filter(
+    (_, element) =>
+      $(element).children().length === 0 && isGamesHeading($(element).text()),
   );
-  if (headings.length !== 1) {
+  if (gamesMarkers.length !== 1) {
     throw extractionError("MISSING_GAMES", "Expected one Games section.");
   }
 
-  const section = headings.first().nextUntil("h1, h2, h3, h4, h5, h6");
+  const sourceLabelledPair = pairFromSourceLabels(
+    $,
+    gamesMarkers.get(0),
+    issueUrl,
+  );
+  if (sourceLabelledPair) return sourceLabelledPair;
+
+  const section = gamesMarkers.first().nextUntil("h1, h2, h3, h4, h5, h6");
   const labels = { real: [], fake: [] };
   section.each((_, element) => {
     const label = normalizeLabel($(element).text());
