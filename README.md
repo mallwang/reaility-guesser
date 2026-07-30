@@ -1,8 +1,8 @@
 # ReAIity Guesser
 
-A small local-first web game: choose which image in each pair is real, reveal the result, and earn one point for each correct answer.
+A small static web game: choose which image in each pair is real, reveal the result, and earn one point for each correct answer. It includes playable example pairs now; curated image pairs can replace them later without changing the game logic.
 
-The game will be published as static assets. An offline importer will collect permitted newsletter rounds from The Deep View, store downloaded images in `assets/`, retain import records in a local SQLite database, and generate the game manifest at `data/rounds.json`.
+The game runs through a local static-file server or unchanged on a static website host. It requires no backend service, database, account, credentials, or environment variables.
 
 ## Requirements
 
@@ -26,16 +26,14 @@ npm test
 ## Documentation
 
 - [Application constitution](docs/constitution.md)
-- [Feature 001: Newsletter image pairs](specs/001-web-scraping-image-pairs/spec.md)
-- [Implementation plan](specs/001-web-scraping-image-pairs/plan.md)
+- [Feature 001: Local game shell](specs/001-local-game-shell/spec.md)
+- [Implementation plan](specs/001-local-game-shell/plan.md)
 
 ## Intended Layout
 
 ```text
-assets/             Downloaded image files used by the static game
-data/rounds.json    Validated playable rounds
-data/game.db        Local importer state; not deployed
-scripts/            Offline import tooling
+assets/examples/    Bundled example image pairs
+data/rounds.json    Version-controlled playable rounds
 src/                Static HTML, CSS, and JavaScript
 tests/              Automated tests
 ```
