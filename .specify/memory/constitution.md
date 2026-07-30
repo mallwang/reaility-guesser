@@ -1,50 +1,81 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version change: unversioned template -> 1.0.0
+- Modified principles: template placeholders -> Static-Only Play; Simple Game Loop;
+	Hosting Parity; Content-Behavior Separation; Local-Only Player Data
+- Added sections: Product Constraints; Delivery Workflow; Governance
+- Removed sections: placeholder-only template guidance
+- Templates: .specify/templates/plan-template.md, .specify/templates/spec-template.md,
+	and .specify/templates/tasks-template.md reviewed; no updates required.
+- Command templates: .specify/templates/commands/ is not present.
+- Runtime guidance: README.md updated to remove archived-feature links.
+- Follow-up TODOs: none.
+-->
+
+# ReAIity Guesser Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Static-Only Play
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+The game MUST run from locally served static assets or unchanged static hosting. It
+MUST NOT require a hosted service, user account, backend, database, credentials, or
+runtime environment configuration. This keeps the game portable and usable from a
+fresh checkout.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Simple Game Loop
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Each round MUST let a player choose one image, explicitly reveal the answer, award
+one point only for a correct choice, and continue to the next round. New features
+MUST preserve this understandable sequence unless the constitution is amended.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Hosting Parity
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+The same web assets MUST work through the documented local static-file server and
+when deployed unchanged to a static website host. Plans and validation steps MUST
+cover both environments.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Content-Behavior Separation
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Round content MUST remain separate from gameplay behavior so curated image pairs can
+be replaced or extended without rewriting the user interface or scoring logic.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Local-Only Player Data
+
+Version-one player selections and scores MUST remain in the browser and MUST NOT be
+transmitted, persisted remotely, or shared with other players.
+
+## Product Constraints
+
+Each playable round MUST contain exactly two displayable images and one unambiguous
+correct answer. The interface MUST distinguish unselected, selected, correct, and
+incorrect states, and it MUST show the final score after the final available round.
+Bundled example assets and a round manifest MUST make the game playable from a fresh
+checkout.
+
+Version one includes bundled example assets, a static round manifest, image-pair
+gameplay, hover feedback, answer reveal, scoring, a final score, and static hosting
+support. It excludes sign-in, leaderboards, remote persistence, multiplayer,
+difficulty modes, and image-pair collection or import tooling.
+
+## Delivery Workflow
+
+Every feature plan MUST pass the Constitution Check before research and again after
+design. Feature specifications MUST state measurable outcomes and bounded scope.
+Implementation tasks MUST preserve independent testability for user stories, and
+validation MUST demonstrate the local-server and static-hosting behaviors required by
+this constitution.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes conflicting project practices. Each specification, plan,
+task list, and implementation review MUST verify compliance with the Core Principles
+and Product Constraints. Amendments require a documented rationale, a semantic version
+bump, and updates to affected templates or guidance in the same change.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Versioning follows semantic versioning: MAJOR for incompatible principle removals or
+redefinitions, MINOR for new or materially expanded principles, and PATCH for
+clarifications that do not change governance. The current version establishes the
+first concrete governed constitution from the initialized template.
+
+**Version**: 1.0.0 | **Ratified**: 2026-07-30 | **Last Amended**: 2026-07-30

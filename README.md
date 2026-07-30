@@ -23,12 +23,6 @@ Run the test suite:
 npm test
 ```
 
-## Documentation
-
-- [Application constitution](docs/constitution.md)
-- [Feature 001: Local game shell](specs/001-local-game-shell/spec.md)
-- [Implementation plan](specs/001-local-game-shell/plan.md)
-
 ## Intended Layout
 
 ```text
