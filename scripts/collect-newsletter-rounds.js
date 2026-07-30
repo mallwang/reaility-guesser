@@ -98,6 +98,7 @@ export async function runCollector({
       assetsDirectory: path.join(rootDirectory, "assets", "rounds"),
       fetchImplementation,
       replace: replaceDateId === dateId,
+      reuseExisting: true,
     });
     await writeManifestRound({
       manifestPath: path.join(rootDirectory, "data", "rounds.json"),

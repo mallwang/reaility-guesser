@@ -44,21 +44,29 @@ export async function writeAssetPair({
   assetsDirectory,
   fetchImplementation = fetch,
   replace = false,
+  reuseExisting = false,
 }) {
   await mkdir(assetsDirectory, { recursive: true });
   const existing = await readdir(assetsDirectory);
   const matching = existing.filter((name) => name.startsWith(`${dateId}-`));
+  const real = matching.find((name) =>
+    /^\d{8}-real\.(jpg|jpeg|png|webp|gif)$/i.test(name),
+  );
+  const fake = matching.find((name) =>
+    /^\d{8}-fake\.(jpg|jpeg|png|webp|gif)$/i.test(name),
+  );
+  if (reuseExisting && real && fake) return { real, fake };
   if (matching.length && !replace) {
     throw assetError("DUPLICATE_DATE", `Assets already exist for ${dateId}.`);
   }
 
-  const [real, fake] = await Promise.all([
+  const [realImage, fakeImage] = await Promise.all([
     downloadImage(pair.real, fetchImplementation),
     downloadImage(pair.fake, fetchImplementation),
   ]);
   const assets = {
-    real: `${dateId}-real${real.extension}`,
-    fake: `${dateId}-fake${fake.extension}`,
+    real: `${dateId}-real${realImage.extension}`,
+    fake: `${dateId}-fake${fakeImage.extension}`,
   };
   const temporary = Object.fromEntries(
     Object.entries(assets).map(([label, name]) => [
@@ -69,8 +77,8 @@ export async function writeAssetPair({
 
   try {
     await Promise.all([
-      writeFile(temporary.real, real.body),
-      writeFile(temporary.fake, fake.body),
+      writeFile(temporary.real, realImage.body),
+      writeFile(temporary.fake, fakeImage.body),
     ]);
     if (replace)
       await Promise.all(

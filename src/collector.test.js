@@ -275,6 +275,37 @@ test("the CLI collects a qualifying issue and reports duplicates without followi
   );
 });
 
+test("the CLI rebuilds a missing manifest from a complete existing asset pair", async (t) => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), "reality-guesser-"));
+  t.after(() => rm(directory, { recursive: true, force: true }));
+  const issueUrl = "https://www.thedeepview.com/newsletter/july-30-2026";
+  const assetsDirectory = path.join(directory, "assets", "rounds");
+  await mkdir(assetsDirectory, { recursive: true });
+  await Promise.all([
+    writeFile(path.join(assetsDirectory, "20260730-real.jpg"), "real"),
+    writeFile(path.join(assetsDirectory, "20260730-fake.png"), "fake"),
+  ]);
+  const requestedUrls = [];
+
+  const report = await runCollector({
+    issueUrl,
+    rootDirectory: directory,
+    fetchImplementation: async (url) => {
+      requestedUrls.push(url);
+      return new Response(await readFixture("valid-pair.html"));
+    },
+  });
+
+  assert.equal(report.outcomes[0].status, "created");
+  assert.deepEqual(requestedUrls, [issueUrl]);
+  assert.equal(
+    JSON.parse(
+      await readFile(path.join(directory, "data", "rounds.json"), "utf8"),
+    )[0].id,
+    "20260730",
+  );
+});
+
 test("archive collection persists discovered issues and processes only new entries", async (t) => {
   const directory = await mkdtemp(path.join(os.tmpdir(), "reality-guesser-"));
   t.after(() => rm(directory, { recursive: true, force: true }));
