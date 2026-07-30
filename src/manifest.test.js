@@ -87,6 +87,57 @@ test("discards non-local image paths", () => {
   assert.equal(result.errors.length, 1);
 });
 
+test("keeps valid same-issue provenance", () => {
+  const round = {
+    ...validRound,
+    provenance: {
+      issue: {
+        date: "2026-07-01",
+        location: "https://example.com/issues/first",
+      },
+    },
+  };
+
+  const result = validateManifest([round]);
+
+  assert.deepEqual(result.rounds, [round]);
+  assert.deepEqual(result.errors, []);
+});
+
+test("discards invalid optional newsletter metadata", () => {
+  const invalidProvenance = {
+    ...validRound,
+    provenance: {
+      issue: { date: "2026-02-30", location: "https://example.com/issue" },
+    },
+  };
+  const invalidLocation = {
+    ...validRound,
+    provenance: {
+      issue: { date: "2026-07-03", location: "http://example.com/issue" },
+    },
+  };
+
+  const result = validateManifest([invalidProvenance, invalidLocation]);
+
+  assert.deepEqual(result.rounds, []);
+  assert.equal(result.errors.length, 2);
+});
+
+test("accepts a stable archive identifier as issue location", () => {
+  const round = {
+    ...validRound,
+    provenance: {
+      issue: { date: "2026-07-03", location: "deep-view-20260703" },
+    },
+  };
+
+  const result = validateManifest([round]);
+
+  assert.deepEqual(result.rounds, [round]);
+  assert.deepEqual(result.errors, []);
+});
+
 test("validates at least two bundled two-choice rounds", async () => {
   const manifest = JSON.parse(
     await readFile(new URL("../data/rounds.json", import.meta.url), "utf8"),

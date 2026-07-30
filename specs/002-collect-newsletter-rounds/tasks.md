@@ -19,7 +19,7 @@ is in scope.
 match the observed source without changing browser runtime dependencies.
 
 - [x] T001 Add the Cheerio collection-time dependency and lockfile entry in package.json and package-lock.json
-- [ ] T002 [P] Replace preliminary fixtures with deterministic archive and issue HTML reproducing `GAMES`, ignored poll links, `Real.png`, and `Fake.png` in scripts/fixtures/newsletter/
+- [x] T002 [P] Replace preliminary fixtures with deterministic archive and issue HTML reproducing `GAMES`, ignored poll links, `Real.png`, and `Fake.png` in scripts/fixtures/newsletter/
 
 ---
 
@@ -30,10 +30,10 @@ validation required by collection.
 
 **CRITICAL**: Complete this phase before implementing the collection story.
 
-- [ ] T003 [P] Update source rules for archive entries, `GAMES`, `Real.png`, `Fake.png`, and ignored links in scripts/collector/source-config.js
-- [ ] T004 [P] Align created, skipped, duplicate, and failed outcome records with same-issue label failures in scripts/collector/report.js
-- [ ] T005 Extend optional single-issue provenance validation while preserving legacy round compatibility in src/manifest.js
-- [ ] T006 [P] Replace reaction metadata coverage with same-issue provenance validation coverage in src/manifest.test.js
+- [x] T003 [P] Update source rules for archive entries, `GAMES`, `Real.png`, `Fake.png`, and ignored links in scripts/collector/source-config.js
+- [x] T004 [P] Align created, skipped, duplicate, and failed outcome records with same-issue label failures in scripts/collector/report.js
+- [x] T005 Extend optional single-issue provenance validation while preserving legacy round compatibility in src/manifest.js
+- [x] T006 [P] Replace reaction metadata coverage with same-issue provenance validation coverage in src/manifest.test.js
 
 **Checkpoint**: Shared source rules and the offline manifest contract are ready.
 
@@ -52,19 +52,19 @@ without writes.
 
 ### Tests for User Story 1
 
-- [ ] T007 [P] [US1] Add fixture-based tests for archive date/link discovery and bounded `GAMES` extraction with exactly one `Real.png` and one `Fake.png` in src/collector.test.js
-- [ ] T008 [P] [US1] Add collector tests proving poll, comment, original-image, and AI-image links are ignored in src/collector.test.js
-- [ ] T009 [P] [US1] Add mocked filesystem and fetch tests for image response validation, atomic real/fake writes, date collisions, and exact replacement authorization in src/collector.test.js
-- [ ] T010 [P] [US1] Add collector tests for atomic manifest merging, explicit `realChoiceId`, and exact `--replace YYYYMMDD` overrides in src/collector.test.js
+- [x] T007 [P] [US1] Add fixture-based tests for archive date/link discovery and bounded `GAMES` extraction with exactly one `Real.png` and one `Fake.png` in src/collector.test.js
+- [x] T008 [P] [US1] Add collector tests proving poll, comment, original-image, and AI-image links are ignored in src/collector.test.js
+- [x] T009 [P] [US1] Add mocked filesystem and fetch tests for image response validation, atomic real/fake writes, date collisions, and exact replacement authorization in src/collector.test.js
+- [x] T010 [P] [US1] Add collector tests for atomic manifest merging, explicit `realChoiceId`, and exact `--replace YYYYMMDD` overrides in src/collector.test.js
 
 ### Implementation for User Story 1
 
-- [ ] T011 [US1] Implement archive issue retrieval and displayed-date parsing in scripts/collector/archive.js
-- [ ] T012 [US1] Implement Cheerio-based bounded Games extraction that requires one `Real.png` and one `Fake.png` image and ignores unrelated links in scripts/collector/extract.js
-- [ ] T013 [US1] Implement validated temporary downloads, extension preservation, date collision preflight, and atomic real/fake pair commits in scripts/collector/assets.js
-- [ ] T014 [US1] Implement manifest preflight, same-issue provenance construction, atomic JSON merge, and exact-date replacement in scripts/collector/manifest.js
-- [ ] T015 [US1] Implement `--issue-url` and `--replace YYYYMMDD` CLI orchestration, resolving labels before committing assets and data/rounds.json in scripts/collect-newsletter-rounds.js
-- [ ] T016 [US1] Verify generated records conform to the player manifest contract and retain only local relative asset paths in data/rounds.json
+- [x] T011 [US1] Implement archive issue retrieval and displayed-date parsing in scripts/collector/archive.js
+- [x] T012 [US1] Implement Cheerio-based bounded Games extraction that requires one `Real.png` and one `Fake.png` image and ignores unrelated links in scripts/collector/extract.js
+- [x] T013 [US1] Implement validated temporary downloads, extension preservation, date collision preflight, and atomic real/fake pair commits in scripts/collector/assets.js
+- [x] T014 [US1] Implement manifest preflight, same-issue provenance construction, atomic JSON merge, and exact-date replacement in scripts/collector/manifest.js
+- [x] T015 [US1] Implement `--issue-url` and `--replace YYYYMMDD` CLI orchestration, resolving labels before committing assets and data/rounds.json in scripts/collect-newsletter-rounds.js
+- [x] T016 [US1] Verify generated records conform to the player manifest contract and retain only local relative asset paths in data/rounds.json
 
 **Checkpoint**: A curator can create a fully resolved static playable round from
 one qualifying issue, while malformed and duplicate candidates remain report-only.
@@ -76,9 +76,9 @@ one qualifying issue, while malformed and duplicate candidates remain report-onl
 **Purpose**: Validate end-to-end collection and static delivery behavior, then
 document the curator workflow.
 
-- [ ] T017 [P] Document archive selection, label requirements, ignored links, CLI examples, replacement safeguards, and report statuses in README.md
-- [ ] T018 Run the complete Node test suite and correct focused regressions in src/ and scripts/
-- [ ] T019 Build, locally serve, and manually verify a resolved round and offline reload from dist/ using package.json and scripts/build.js
+- [x] T017 [P] Document archive selection, label requirements, ignored links, CLI examples, replacement safeguards, and report statuses in README.md
+- [x] T018 Run the complete Node test suite and correct focused regressions in src/ and scripts/
+- [x] T019 Build, locally serve, and manually verify a resolved round and offline reload from dist/ using package.json and scripts/build.js
 - [ ] T020 Run the representative ten-issue curator validation and review structured exclusions for a specific reason in scripts/collect-newsletter-rounds.js
 
 ---

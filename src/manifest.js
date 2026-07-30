@@ -21,6 +21,47 @@ function validateChoice(choice) {
   );
 }
 
+function isValidIssueDate(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    return false;
+  }
+
+  const [year, month, day] = value.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return (
+    date.getUTCFullYear() === year &&
+    date.getUTCMonth() === month - 1 &&
+    date.getUTCDate() === day
+  );
+}
+
+function isValidIssueLocation(value) {
+  if (!isNonEmptyString(value)) {
+    return false;
+  }
+
+  if (!value.startsWith("https://")) {
+    return !/\s/.test(value) && !/^[a-z][a-z\d+.-]*:/i.test(value);
+  }
+
+  try {
+    return new URL(value).protocol === "https:";
+  } catch {
+    return false;
+  }
+}
+
+function validateProvenance(provenance) {
+  return (
+    provenance &&
+    typeof provenance === "object" &&
+    provenance.issue &&
+    typeof provenance.issue === "object" &&
+    isValidIssueDate(provenance.issue.date) &&
+    isValidIssueLocation(provenance.issue.location)
+  );
+}
+
 function validateRound(round) {
   if (
     !round ||
@@ -37,7 +78,8 @@ function validateRound(round) {
   const choiceIds = round.choices.map((choice) => choice.id);
   return (
     new Set(choiceIds).size === 2 &&
-    choiceIds.filter((id) => id === round.realChoiceId).length === 1
+    choiceIds.filter((id) => id === round.realChoiceId).length === 1 &&
+    (round.provenance === undefined || validateProvenance(round.provenance))
   );
 }
 
