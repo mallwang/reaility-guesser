@@ -224,6 +224,570 @@
     },
     "https://www.thedeepview.com/newsletter/openai-s-superapp-signals-the-agentic-future": {
       "date": "2026-04-14"
+    },
+    "https://www.thedeepview.com/newsletter/how-anthropic-models-made-easy-prey-of-3-enterprises": {
+      "date": "2026-08-03"
+    },
+    "https://www.thedeepview.com/newsletter/why-the-ai-race-just-shifted-back-toward-microsoft": {
+      "date": "2026-07-31"
+    },
+    "https://www.thedeepview.com/newsletter/ai-s-next-big-chip-bet-may-be-biological": {
+      "date": "2026-04-13"
+    },
+    "https://www.thedeepview.com/newsletter/at-humanx-ai-s-frictions-took-center-stage": {
+      "date": "2026-04-10"
+    },
+    "https://www.thedeepview.com/newsletter/meta-gets-back-in-the-game-with-muse-spark-model": {
+      "date": "2026-04-09"
+    },
+    "https://www.thedeepview.com/newsletter/inside-openai-s-case-for-an-ai-new-deal": {
+      "date": "2026-04-08"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-passes-30b-arr-after-pentagon-clash": {
+      "date": "2026-04-07"
+    },
+    "https://www.thedeepview.com/newsletter/why-nvidia-chose-open-models-to-reshape-ai": {
+      "date": "2026-04-06"
+    },
+    "https://www.thedeepview.com/newsletter/ai-fakes-emotion-but-the-risks-are-real": {
+      "date": "2026-04-03"
+    },
+    "https://www.thedeepview.com/newsletter/claude-code-leak-what-happened-what-s-next": {
+      "date": "2026-04-02"
+    },
+    "https://www.thedeepview.com/newsletter/openai-anthropic-prep-to-unleash-ai-s-next-leap": {
+      "date": "2026-04-01"
+    },
+    "https://www.thedeepview.com/newsletter/americans-souring-on-ai-new-data-shows": {
+      "date": "2026-03-31"
+    },
+    "https://www.thedeepview.com/newsletter/claude-booms-uptime-falters-users-get-new-limits": {
+      "date": "2026-03-30"
+    },
+    "https://www.thedeepview.com/newsletter/apple-could-reframe-siri-as-an-ai-platform": {
+      "date": "2026-03-27"
+    },
+    "https://www.thedeepview.com/newsletter/mistral-gives-hands-free-productivity-a-boost": {
+      "date": "2026-03-26"
+    },
+    "https://www.thedeepview.com/newsletter/microsoft-adopts-stargate-s-orphaned-ai-compute": {
+      "date": "2026-03-25"
+    },
+    "https://www.thedeepview.com/newsletter/iran-conflict-threatens-ai-and-global-economy": {
+      "date": "2026-03-24"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-makes-its-desktop-ai-agent-even-smarter": {
+      "date": "2026-03-23"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-gtc-2026-our-top-4-trends": {
+      "date": "2026-03-20"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-chases-scale-as-user-owned-ai-emerges": {
+      "date": "2026-03-19"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-throws-its-weight-behind-openclaw-agents": {
+      "date": "2026-03-18"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-unveils-new-plans-for-robots-and-space": {
+      "date": "2026-03-17"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-gtc-3-trends-to-watch": {
+      "date": "2026-03-16"
+    },
+    "https://www.thedeepview.com/newsletter/ai-mishap-deletes-millions-of-amazon-orders": {
+      "date": "2026-03-13"
+    },
+    "https://www.thedeepview.com/newsletter/perplexity-launches-desktop-ai-worker-on-mac": {
+      "date": "2026-03-12"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-bets-on-murati-s-frontier-ai-startup": {
+      "date": "2026-03-11"
+    },
+    "https://www.thedeepview.com/newsletter/openai-google-staff-back-anthropic-stance": {
+      "date": "2026-03-10"
+    },
+    "https://www.thedeepview.com/newsletter/ai-war-fakes-are-fooling-millions": {
+      "date": "2026-03-09"
+    },
+    "https://www.thedeepview.com/newsletter/openai-s-gpt-5-4-just-got-a-lot-more-agentic": {
+      "date": "2026-03-06"
+    },
+    "https://www.thedeepview.com/newsletter/new-coalition-demands-pro-human-ai-pact": {
+      "date": "2026-03-05"
+    },
+    "https://www.thedeepview.com/newsletter/ai-giants-race-to-build-lighter-models": {
+      "date": "2026-03-04"
+    },
+    "https://www.thedeepview.com/newsletter/the-fight-over-who-controls-ai-just-began": {
+      "date": "2026-03-03"
+    },
+    "https://www.thedeepview.com/newsletter/claude-surges-to-no-1-amid-pentagon-conflict": {
+      "date": "2026-03-02"
+    },
+    "https://www.thedeepview.com/newsletter/why-anthropic-defied-the-pentagon": {
+      "date": "2026-02-27"
+    },
+    "https://www.thedeepview.com/newsletter/perplexity-may-have-built-a-better-openclaw": {
+      "date": "2026-02-26"
+    },
+    "https://www.thedeepview.com/newsletter/can-an-ai-agent-become-your-iron-man-suit": {
+      "date": "2026-02-25"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-flags-chinese-models-for-stealing": {
+      "date": "2026-02-24"
+    },
+    "https://www.thedeepview.com/newsletter/openai-s-6-device-push-reveals-a-frontrunner": {
+      "date": "2026-02-23"
+    },
+    "https://www.thedeepview.com/newsletter/gemini-3-1-pro-wins-on-performance-and-cost": {
+      "date": "2026-02-20"
+    },
+    "https://www.thedeepview.com/newsletter/google-lyria-3-brings-musical-powers-to-texting": {
+      "date": "2026-02-19"
+    },
+    "https://www.thedeepview.com/newsletter/sonnet-4-6-anthropic-goes-beyond-techies": {
+      "date": "2026-02-18"
+    },
+    "https://www.thedeepview.com/newsletter/ai-companies-court-pentagon-anthropic-resists": {
+      "date": "2026-02-17"
+    },
+    "https://www.thedeepview.com/newsletter/openai-taps-openclaw-for-personal-ai-agents": {
+      "date": "2026-02-16"
+    },
+    "https://www.thedeepview.com/newsletter/apple-s-siri-revamp-slips-as-features-get-split": {
+      "date": "2026-02-13"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-tells-on-itself-in-safety-report": {
+      "date": "2026-02-12"
+    },
+    "https://www.thedeepview.com/newsletter/ai-leads-people-to-work-more-not-less": {
+      "date": "2026-02-11"
+    },
+    "https://www.thedeepview.com/newsletter/one-prompt-can-break-ai-safety-microsoft-warns": {
+      "date": "2026-02-10"
+    },
+    "https://www.thedeepview.com/newsletter/ai-super-bowl-ads-missed-the-mark": {
+      "date": "2026-02-09"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-closes-the-multi-agent-gap-with-openai": {
+      "date": "2026-02-06"
+    },
+    "https://www.thedeepview.com/newsletter/mistral-supercharges-voice-ai-with-new-models": {
+      "date": "2026-02-05"
+    },
+    "https://www.thedeepview.com/newsletter/apple-rides-ai-coding-wave-with-xcode-upgrade": {
+      "date": "2026-02-04"
+    },
+    "https://www.thedeepview.com/newsletter/openai-turns-codex-into-a-multi-agent-tool": {
+      "date": "2026-02-03"
+    },
+    "https://www.thedeepview.com/newsletter/the-agents-are-getting-weird-on-moltbook": {
+      "date": "2026-02-02"
+    },
+    "https://www.thedeepview.com/newsletter/google-s-project-genie-generates-interactive-worlds": {
+      "date": "2026-01-30"
+    },
+    "https://www.thedeepview.com/newsletter/students-use-ai-humanizer-tools-to-make-ai-text-look-human": {
+      "date": "2026-01-29"
+    },
+    "https://www.thedeepview.com/newsletter/kimi-adds-to-china-s-open-source-wins": {
+      "date": "2026-01-28"
+    },
+    "https://www.thedeepview.com/newsletter/mbzuai-unveils-industry-leading-reasoning-model": {
+      "date": "2026-01-27"
+    },
+    "https://www.thedeepview.com/newsletter/will-world-models-beat-llms-on-the-path-to-agi": {
+      "date": "2026-01-26"
+    },
+    "https://www.thedeepview.com/newsletter/apple-is-retooling-siri-for-a-run-at-chatgpt": {
+      "date": "2026-01-23"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-rewrites-the-book-on-constitutional-ai": {
+      "date": "2026-01-22"
+    },
+    "https://www.thedeepview.com/newsletter/can-chatgpt-age-checks-keep-kids-safe": {
+      "date": "2026-01-21"
+    },
+    "https://www.thedeepview.com/newsletter/breakthrough-new-class-of-ai-tops-llms": {
+      "date": "2026-01-20"
+    },
+    "https://www.thedeepview.com/newsletter/openai-caves-to-ads-it-ll-be-fine": {
+      "date": "2026-01-19"
+    },
+    "https://www.thedeepview.com/newsletter/openai-leads-smb-as-anthropic-wins-enterprise": {
+      "date": "2026-01-16"
+    },
+    "https://www.thedeepview.com/newsletter/grok-s-explicit-images-draw-new-scrutiny": {
+      "date": "2026-01-15"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-s-cowork-widens-its-lead-with-pros": {
+      "date": "2026-01-14"
+    },
+    "https://www.thedeepview.com/newsletter/apple-s-google-powered-siri-will-reshape-ai": {
+      "date": "2026-01-13"
+    },
+    "https://www.thedeepview.com/newsletter/deepseek-readies-its-next-ai-disruption": {
+      "date": "2026-01-12"
+    },
+    "https://www.thedeepview.com/newsletter/6-ai-trends-that-defined-ces-2026": {
+      "date": "2026-01-09"
+    },
+    "https://www.thedeepview.com/newsletter/openai-launches-chatgpt-health-hype-vs-fear": {
+      "date": "2026-01-08"
+    },
+    "https://www.thedeepview.com/newsletter/enterprise-ai-is-the-surprise-star-of-ces": {
+      "date": "2026-01-07"
+    },
+    "https://www.thedeepview.com/newsletter/new-nvidia-ai-chip-5x-faster-arriving-early": {
+      "date": "2026-01-06"
+    },
+    "https://www.thedeepview.com/newsletter/8-big-ai-shifts-to-watch-in-2026": {
+      "date": "2026-01-05"
+    },
+    "https://www.thedeepview.com/newsletter/ai-agents-in-2025-breakthrough-or-overhyped": {
+      "date": "2026-01-02"
+    },
+    "https://www.thedeepview.com/newsletter/ai-brings-wealth-building-to-non-millionaires": {
+      "date": "2025-12-30"
+    },
+    "https://www.thedeepview.com/newsletter/ai-agents-break-free-from-the-chat-prompt": {
+      "date": "2025-12-29"
+    },
+    "https://www.thedeepview.com/newsletter/prediction-markets-google-to-win-2026-ai-race": {
+      "date": "2025-12-26"
+    },
+    "https://www.thedeepview.com/newsletter/our-love-hate-relationship-with-ai-slop": {
+      "date": "2025-12-24"
+    },
+    "https://www.thedeepview.com/newsletter/openai-anthropic-launch-dueling-benchmarks": {
+      "date": "2025-12-23"
+    },
+    "https://www.thedeepview.com/newsletter/altman-on-openai-s-ipo-jobs-agi-and-gpt-6": {
+      "date": "2025-12-22"
+    },
+    "https://www.thedeepview.com/newsletter/new-report-contradicts-ai-job-fears": {
+      "date": "2025-12-19"
+    },
+    "https://www.thedeepview.com/newsletter/demis-vs-lecun-who-do-we-believe-on-agi": {
+      "date": "2025-12-18"
+    },
+    "https://www.thedeepview.com/newsletter/ai-s-impact-on-jobs-is-getting-more-complicated": {
+      "date": "2025-12-17"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-wants-to-fill-ai-s-open-source-gap": {
+      "date": "2025-12-16"
+    },
+    "https://www.thedeepview.com/newsletter/trump-s-eo-nationalizing-ai-lacks-teeth": {
+      "date": "2025-12-15"
+    },
+    "https://www.thedeepview.com/newsletter/physical-ai-goes-from-words-to-worlds": {
+      "date": "2025-12-14"
+    },
+    "https://www.thedeepview.com/newsletter/openai-s-gpt-5-2-is-really-good-at-spreadsheets": {
+      "date": "2025-12-12"
+    },
+    "https://www.thedeepview.com/newsletter/meta-s-open-source-era-may-be-over": {
+      "date": "2025-12-11"
+    },
+    "https://www.thedeepview.com/newsletter/tech-giants-play-nice-with-agents": {
+      "date": "2025-12-10"
+    },
+    "https://www.thedeepview.com/newsletter/trump-to-challenge-state-ai-laws": {
+      "date": "2025-12-09"
+    },
+    "https://www.thedeepview.com/newsletter/nyt-s-crusade-against-ai-has-a-new-target": {
+      "date": "2025-12-08"
+    },
+    "https://www.thedeepview.com/newsletter/agi-might-have-an-efficiency-problem": {
+      "date": "2025-12-07"
+    },
+    "https://www.thedeepview.com/newsletter/eu-launches-ai-plan-to-catch-us-and-china": {
+      "date": "2025-12-05"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-ipo-wouldn-t-be-for-the-money": {
+      "date": "2025-12-04"
+    },
+    "https://www.thedeepview.com/newsletter/openai-tops-leaderboard-of-thinking-algorithms": {
+      "date": "2025-12-03"
+    },
+    "https://www.thedeepview.com/newsletter/llms-won-t-get-us-to-agi-sustkever": {
+      "date": "2025-12-02"
+    },
+    "https://www.thedeepview.com/newsletter/research-finds-ai-is-ready-to-displace-jobs": {
+      "date": "2025-12-01"
+    },
+    "https://www.thedeepview.com/newsletter/ai-chatbots-do-your-holiday-shopping": {
+      "date": "2025-11-28"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-clutches-its-crown": {
+      "date": "2025-11-26"
+    },
+    "https://www.thedeepview.com/newsletter/amazon-invest-50-billion-in-government-ai": {
+      "date": "2025-11-25"
+    },
+    "https://www.thedeepview.com/newsletter/google-is-making-openai-nervous": {
+      "date": "2025-11-24"
+    },
+    "https://www.thedeepview.com/newsletter/ai-regulation-keeps-getting-trickier": {
+      "date": "2025-11-21"
+    },
+    "https://www.thedeepview.com/newsletter/kids-shouldn-t-use-chatbots-but-will-anyways": {
+      "date": "2025-11-20"
+    },
+    "https://www.thedeepview.com/newsletter/google-unveils-gemini-3-in-path-toward-agi": {
+      "date": "2025-11-19"
+    },
+    "https://www.thedeepview.com/newsletter/perplexity-openai-voted-flop-risks-at-ai-conference": {
+      "date": "2025-11-18"
+    },
+    "https://www.thedeepview.com/newsletter/ai-coding-tools-rake-in-funding": {
+      "date": "2025-11-17"
+    },
+    "https://www.thedeepview.com/newsletter/ai-could-cause-a-power-shortfall": {
+      "date": "2025-11-14"
+    },
+    "https://www.thedeepview.com/newsletter/why-world-models-could-be-the-future-of-ai": {
+      "date": "2025-11-13"
+    },
+    "https://www.thedeepview.com/newsletter/tech-firms-seek-overseas-data-center-dominance": {
+      "date": "2025-11-12"
+    },
+    "https://www.thedeepview.com/newsletter/eu-could-loosen-privacy-tech-regulations": {
+      "date": "2025-11-11"
+    },
+    "https://www.thedeepview.com/newsletter/tech-firms-forge-ahead-on-superintelligence": {
+      "date": "2025-11-10"
+    },
+    "https://www.thedeepview.com/newsletter/perplexity-snap-ink-400-million-partnership": {
+      "date": "2025-11-07"
+    },
+    "https://www.thedeepview.com/newsletter/google-targets-space-based-ai-infrastructure": {
+      "date": "2025-11-05"
+    },
+    "https://www.thedeepview.com/newsletter/openai-adds-amazon-to-deals-frenzy": {
+      "date": "2025-11-04"
+    },
+    "https://www.thedeepview.com/newsletter/ai-firms-grapple-with-emotional-chatbots": {
+      "date": "2025-11-03"
+    },
+    "https://www.thedeepview.com/newsletter/umg-forges-ai-partnerships": {
+      "date": "2025-10-31"
+    },
+    "https://www.thedeepview.com/newsletter/openai-s-atlas-browser-breeds-fertile-ground-for-prompt-injection-attacks": {
+      "date": "2025-10-30"
+    },
+    "https://www.thedeepview.com/newsletter/openai-s-500b-restructuring-sets-stage-for-blockbuster-ipo": {
+      "date": "2025-10-29"
+    },
+    "https://www.thedeepview.com/newsletter/openai-s-expansion-into-the-eu-spells-trouble-for-ai-startups": {
+      "date": "2025-10-28"
+    },
+    "https://www.thedeepview.com/newsletter/thousands-call-for-superintelligence-guardrails": {
+      "date": "2025-10-27"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-google-partner-on-tpus": {
+      "date": "2025-10-24"
+    },
+    "https://www.thedeepview.com/newsletter/openai-ditches-data-labelers-for-goldman-bankers": {
+      "date": "2025-10-23"
+    },
+    "https://www.thedeepview.com/newsletter/the-ai-search-battle-heats-up": {
+      "date": "2025-10-22"
+    },
+    "https://www.thedeepview.com/newsletter/ai-has-a-copyright-problem": {
+      "date": "2025-10-21"
+    },
+    "https://www.thedeepview.com/newsletter/ibm-partners-with-chip-firm-groq": {
+      "date": "2025-10-20"
+    },
+    "https://www.thedeepview.com/newsletter/why-apple-needs-to-fight-ai-brain-drain": {
+      "date": "2025-10-17"
+    },
+    "https://www.thedeepview.com/newsletter/nscale-scores-microsoft-deal-hints-at-ipo": {
+      "date": "2025-10-16"
+    },
+    "https://www.thedeepview.com/newsletter/amd-oracle-partnership-highlights-nvidia-rivalry": {
+      "date": "2025-10-15"
+    },
+    "https://www.thedeepview.com/newsletter/openai-adds-broadcom-into-deals-stockpile": {
+      "date": "2025-10-14"
+    },
+    "https://www.thedeepview.com/newsletter/teens-turn-to-ai-for-emotional-support": {
+      "date": "2025-10-13"
+    },
+    "https://www.thedeepview.com/newsletter/ai-video-tools-stoke-hollywood-ire": {
+      "date": "2025-10-10"
+    },
+    "https://www.thedeepview.com/newsletter/eu-boosts-ai-efforts-investment": {
+      "date": "2025-10-09"
+    },
+    "https://www.thedeepview.com/newsletter/figure-to-debut-next-gen-humanoid-robot": {
+      "date": "2025-10-08"
+    },
+    "https://www.thedeepview.com/newsletter/would-the-ai-bubble-be-worth-it": {
+      "date": "2025-10-06"
+    },
+    "https://www.thedeepview.com/newsletter/how-sf-compute-corners-to-offtake-market": {
+      "date": "2025-10-03"
+    },
+    "https://www.thedeepview.com/newsletter/meta-to-use-ai-to-inform-ads-content": {
+      "date": "2025-10-02"
+    },
+    "https://www.thedeepview.com/newsletter/legal-ai-frenzy-grows-as-eve-hits-1b": {
+      "date": "2025-10-01"
+    },
+    "https://www.thedeepview.com/newsletter/are-ai-models-the-future-of-fashion": {
+      "date": "2025-09-30"
+    },
+    "https://www.thedeepview.com/newsletter/un-aims-to-shape-global-ai-rules": {
+      "date": "2025-09-29"
+    },
+    "https://www.thedeepview.com/newsletter/musk-xai-make-federal-government-comeback": {
+      "date": "2025-09-26"
+    },
+    "https://www.thedeepview.com/newsletter/alibaba-joins-ai-infrastructure-race": {
+      "date": "2025-09-25"
+    },
+    "https://www.thedeepview.com/newsletter/oracle-softbank-openai-power-stargate-expansion-9dd0": {
+      "date": "2025-09-24"
+    },
+    "https://www.thedeepview.com/newsletter/openai-nvidia-data-center-deal-highlights-ai-s-hunger-for-power": {
+      "date": "2025-09-23"
+    },
+    "https://www.thedeepview.com/newsletter/neuralink-s-speech-restoring-device-set-for-clinical-trial": {
+      "date": "2025-09-22"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-invests-5-billion-in-intel": {
+      "date": "2025-09-19"
+    },
+    "https://www.thedeepview.com/newsletter/human-oversight-remains-crucial-as-ai-testing-surges": {
+      "date": "2025-09-18"
+    },
+    "https://www.thedeepview.com/newsletter/fiverr-cuts-hundreds-of-jobs-because-of-ai": {
+      "date": "2025-09-17"
+    },
+    "https://www.thedeepview.com/newsletter/chatgpt-vs-claude-how-people-really-use-ai": {
+      "date": "2025-09-16"
+    },
+    "https://www.thedeepview.com/newsletter/perplexity-faces-another-legal-challenge": {
+      "date": "2025-09-15"
+    },
+    "https://www.thedeepview.com/newsletter/oracle-deal-highlights-ai-s-scaling-pressure": {
+      "date": "2025-09-12"
+    },
+    "https://www.thedeepview.com/newsletter/ai-infrastructure-company-raises-3b-after-17b-microsoft-contract": {
+      "date": "2025-09-11"
+    },
+    "https://www.thedeepview.com/newsletter/the-ai-assistant-evolves-smarter-proactive-messaging": {
+      "date": "2025-09-10"
+    },
+    "https://www.thedeepview.com/newsletter/openai-shakes-up-the-chip-game": {
+      "date": "2025-09-09"
+    },
+    "https://www.thedeepview.com/newsletter/trump-s-trillion-dollar-tech-dinner": {
+      "date": "2025-09-08"
+    },
+    "https://www.thedeepview.com/newsletter/nfl-kicks-off-season-with-ai-powered-campaign": {
+      "date": "2025-09-05"
+    },
+    "https://www.thedeepview.com/newsletter/trump-claims-viral-white-house-trash-video-is-ai-generated": {
+      "date": "2025-09-04"
+    },
+    "https://www.thedeepview.com/newsletter/claude-maker-worth-more-than-most-fortune-500-companies": {
+      "date": "2025-09-03"
+    },
+    "https://www.thedeepview.com/newsletter/xai-sues-ex-engineer-alleging-he-stole-trade-secrets": {
+      "date": "2025-09-02"
+    },
+    "https://www.thedeepview.com/newsletter/microsoft-breaks-up-with-openai-s-voice-models": {
+      "date": "2025-08-29"
+    },
+    "https://www.thedeepview.com/newsletter/perplexity-s-downloads-jump-from-790k-to-6-69m-in-one-month": {
+      "date": "2025-08-28"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-s-copyright-settlement-90fd01f3abc67018": {
+      "date": "2025-08-27"
+    },
+    "https://www.thedeepview.com/newsletter/tech-giants-spend-100m-to-stop-ai-regulation-before-it-starts": {
+      "date": "2025-08-26"
+    },
+    "https://www.thedeepview.com/newsletter/meta-brings-midjourney-s-capabilities-to-3-9-billion-users": {
+      "date": "2025-08-25"
+    },
+    "https://www.thedeepview.com/newsletter/your-gemini-prompts-probably-use-less-energy-than-you-think-795c8745c7009698": {
+      "date": "2025-08-22"
+    },
+    "https://www.thedeepview.com/newsletter/harvard-dropouts-launch-ai-glasses-that-never-stop-listening": {
+      "date": "2025-08-21"
+    },
+    "https://www.thedeepview.com/newsletter/nvidia-develops-chip-specifically-for-chinese-market-restrictions": {
+      "date": "2025-08-20"
+    },
+    "https://www.thedeepview.com/newsletter/grok-s-crazy-conspiracist-convinces-users-of-global-cabals": {
+      "date": "2025-08-19"
+    },
+    "https://www.thedeepview.com/newsletter/ai-toys-could-unlock-the-next-consumer-spending-wave": {
+      "date": "2025-08-18"
+    },
+    "https://www.thedeepview.com/newsletter/meta-permitted-romantic-ai-conversations-with-minors-0dbb2bfa2d099f37": {
+      "date": "2025-08-15"
+    },
+    "https://www.thedeepview.com/newsletter/the-surveillance-state-goes-ai": {
+      "date": "2025-08-14"
+    },
+    "https://www.thedeepview.com/newsletter/altman-s-new-rival-to-elon-musk-s-neuralink": {
+      "date": "2025-08-13"
+    },
+    "https://www.thedeepview.com/newsletter/23-year-old-fired-from-openai-now-manages-1-5-billion": {
+      "date": "2025-08-12"
+    },
+    "https://www.thedeepview.com/newsletter/computer-science-majors-face-worse-job-prospects-than-art-history": {
+      "date": "2025-08-11"
+    },
+    "https://www.thedeepview.com/newsletter/gpt-5-moves-from-college-student-to-phd-level-expert-28c76c8d32c07c53": {
+      "date": "2025-08-08"
+    },
+    "https://www.thedeepview.com/newsletter/trump-announces-100-chip-tariffs-then-exempts-everyone": {
+      "date": "2025-08-07"
+    },
+    "https://www.thedeepview.com/newsletter/after-6-years-of-secrecy-openai-releases-free-ai-models": {
+      "date": "2025-08-06"
+    },
+    "https://www.thedeepview.com/newsletter/ai-trading-bots-learn-market-manipulation-without-being-taught": {
+      "date": "2025-08-05"
+    },
+    "https://www.thedeepview.com/newsletter/anthropic-catches-openai-using-claude-to-build-gpt-5": {
+      "date": "2025-08-04"
+    },
+    "https://www.thedeepview.com/newsletter/people-can-t-tell-ai-bunnies-from-real-ones-anymore-e641c909642b117d": {
+      "date": "2025-08-01"
+    },
+    "https://www.thedeepview.com/newsletter/federal-judge-tells-musk-and-altman-to-grow-up": {
+      "date": "2025-07-31"
+    },
+    "https://www.thedeepview.com/newsletter/meta-lets-job-candidates-cheat-with-ai": {
+      "date": "2025-07-30"
+    },
+    "https://www.thedeepview.com/newsletter/china-s-newest-ai-model-costs-87-less-than-deepseek": {
+      "date": "2025-07-29"
+    },
+    "https://www.thedeepview.com/newsletter/chatgpt-co-creator-becomes-meta-s-chief-scientist": {
+      "date": "2025-07-28"
+    },
+    "https://www.thedeepview.com/newsletter/ai-may-soon-think-beyond-our-understanding": {
+      "date": "2025-07-25"
+    },
+    "https://www.thedeepview.com/newsletter/trump-bans-ideologically-biased-ai-from-government": {
+      "date": "2025-07-24"
+    },
+    "https://www.thedeepview.com/newsletter/openai-and-uk-join-forces-to-power-ai-growth": {
+      "date": "2025-07-23"
+    },
+    "https://www.thedeepview.com/newsletter/human-wins-final-battle-against-ai-coders": {
+      "date": "2025-07-22"
+    },
+    "https://www.thedeepview.com/newsletter/amazon-says-prove-ai-use-if-you-want-a-promotion-981e23fae1a70114": {
+      "date": "2025-07-21"
     }
   }
 }
